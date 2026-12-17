@@ -44,7 +44,7 @@ npm run check    # lint + tipos + build
 ### Adicionar um projeto
 
 1. Coloque as capturas em `public/sites/matheus/projects/`.
-2. Adicione um item em `projects` no `projects.ts` (`slug`, `name`, `category`, `tagline`, `lede`, `screenshots`, `points`, `stack`, `links` e os campos opcionais).
+2. Adicione um item em `projects` no `projects.ts` (`slug`, `name`, `category`, `tagline`, `lede`, `screenshots`, `points`, `stack`, `links` e os campos opcionais, como `video`).
 3. A página `/work/<slug>`, o item em `/work` e o card na home aparecem no próximo build, na ordem do array.
 
 ### Animações
