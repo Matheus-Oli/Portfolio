@@ -47,24 +47,8 @@ export default async function ProjectPage({ params }: Props) {
         <p className="doc__lede reveal reveal--sm">{project.lede}</p>
         {project.screenshots.length > 0 ? (
           <div className="reveal">
-            <Shots images={project.screenshots} name={project.name} />
+            <Shots images={project.screenshots} video={project.video} name={project.name} />
           </div>
-        ) : null}
-        {project.video ? (
-          <section className="doc__video reveal">
-            <h2>{project.video.title}</h2>
-            <video
-              src={project.video.src}
-              poster={project.video.poster}
-              aria-label={`${project.name}: ${project.video.title}`}
-              width={1920}
-              height={1080}
-              controls
-              muted
-              playsInline
-              preload="none"
-            />
-          </section>
         ) : null}
         <div className="doc__body">
           <div className="doc__sections">

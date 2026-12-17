@@ -14,7 +14,7 @@ export type ProjectPoint = string;
 /** A button in the "Construído com" card; rendered only when present. */
 export type ProjectLink = { label: string; href: string };
 
-/** A video shown below the screenshots; `poster` is the still shown before it plays. */
+/** A video shown in the gallery, right after the first screenshot; `poster` is the still shown before it plays. */
 export type ProjectVideo = { src: string; poster: string; title: string };
 
 export type Project = {
@@ -72,6 +72,45 @@ export const projects: Project[] = [
     ],
   },
   {
+    slug: "rpguild",
+    name: "RPGuild",
+    year: "2026",
+    category: "Pessoal",
+    tagline: "A sua mesa de RPG: toda campanha em um só lugar",
+    lede: "Plataforma aberta e gratuita para grupos de RPG de mesa. O mestre cria a campanha, convida os amigos e reúne num só lugar as fichas, as rolagens em tempo real, os documentos e a agenda de sessões, antes, durante e depois do jogo.",
+    summary: "Plataforma aberta para grupos de RPG de mesa: campanhas, fichas, rolagens em tempo real, documentos e agenda num só lugar.",
+    screenshots: [
+      `${SHOTS}/rpguild.webp`,
+      `${SHOTS}/rpguild-campanhas.webp`,
+      `${SHOTS}/rpguild-rolagens.webp`,
+      `${SHOTS}/rpguild-documentos.webp`,
+      `${SHOTS}/rpguild-agenda.webp`,
+    ],
+    video: {
+      src: `${SHOTS}/rpguild-bandeja.mp4`,
+      poster: `${SHOTS}/rpguild-bandeja.webp`,
+      title: "A bandeja em ação",
+    },
+    points: [
+      "**Fichas que fazem as contas:** criação passo a passo e cálculos automáticos para D&D 2024 e Call of Cthulhu",
+      "**Rolagens confiáveis:** dados 3D na tela, com sorteio feito no servidor e histórico que ninguém edita",
+      "**Documentos da mesa:** pastas e diários com editor de texto, privados ou abertos ao grupo",
+      "**Agenda:** confirmação de presença, lembretes por e-mail e aviso de conflito de horário",
+      "**Taberna:** lista de amigos, de onde saem os convites para as campanhas",
+    ],
+    role: [
+      "Desenvolvimento full stack do produto, do design system ao deploy",
+      "Front-end em **React** e **TypeScript**, com **Tailwind CSS** e dados 3D em **Three.js**",
+      "API em **ASP.NET Core (.NET 10)** em camadas, com **PostgreSQL**, tempo real via **SignalR** e jobs com **Hangfire**",
+      "Deploy no **Cloudflare Pages** (front) e na **Oracle Cloud** com **Docker** (API e banco), com CI/CD no **GitHub Actions**",
+    ],
+    stack: ["React", "TypeScript", "Tailwind CSS", "Three.js", "C#", ".NET", "PostgreSQL", "SignalR", "Docker", "GitHub Actions"],
+    links: [
+      { label: "Projeto", href: "https://rpguild.pages.dev/" },
+      { label: "Repositório", href: "https://github.com/Matheus-Oli/RPGuild" },
+    ],
+  },
+  {
     slug: "maximus",
     name: "Maximus",
     year: undefined, // TODO: ano
@@ -125,45 +164,6 @@ export const projects: Project[] = [
     links: [
       { label: "Demo", href: "https://money-route.vercel.app/" },
       { label: "Instagram", href: "https://www.instagram.com/moneyroutebr/" },
-    ],
-  },
-  {
-    slug: "rpguild",
-    name: "RPGuild",
-    year: "2026",
-    category: "Pessoal",
-    tagline: "A sua mesa de RPG: toda campanha em um só lugar",
-    lede: "Plataforma aberta e gratuita para grupos de RPG de mesa. O mestre cria a campanha, convida os amigos e reúne num só lugar as fichas, as rolagens em tempo real, os documentos e a agenda de sessões, antes, durante e depois do jogo.",
-    summary: "Plataforma aberta para grupos de RPG de mesa: campanhas, fichas, rolagens em tempo real, documentos e agenda num só lugar.",
-    screenshots: [
-      `${SHOTS}/rpguild.webp`,
-      `${SHOTS}/rpguild-campanhas.webp`,
-      `${SHOTS}/rpguild-rolagens.webp`,
-      `${SHOTS}/rpguild-documentos.webp`,
-      `${SHOTS}/rpguild-agenda.webp`,
-    ],
-    video: {
-      src: `${SHOTS}/rpguild-bandeja.mp4`,
-      poster: `${SHOTS}/rpguild-bandeja.webp`,
-      title: "A bandeja em ação",
-    },
-    points: [
-      "**Fichas que fazem as contas:** criação passo a passo e cálculos automáticos para D&D 2024 e Call of Cthulhu",
-      "**Rolagens confiáveis:** dados 3D na tela, com sorteio feito no servidor e histórico que ninguém edita",
-      "**Documentos da mesa:** pastas e diários com editor de texto, privados ou abertos ao grupo",
-      "**Agenda:** confirmação de presença, lembretes por e-mail e aviso de conflito de horário",
-      "**Taberna:** lista de amigos, de onde saem os convites para as campanhas",
-    ],
-    role: [
-      "Desenvolvimento full stack do produto, do design system ao deploy",
-      "Front-end em **React** e **TypeScript**, com **Tailwind CSS** e dados 3D em **Three.js**",
-      "API em **ASP.NET Core (.NET 10)** em camadas, com **PostgreSQL**, tempo real via **SignalR** e jobs com **Hangfire**",
-      "Deploy no **Cloudflare Pages** (front) e na **Oracle Cloud** com **Docker** (API e banco), com CI/CD no **GitHub Actions**",
-    ],
-    stack: ["React", "TypeScript", "Tailwind CSS", "Three.js", "C#", ".NET", "PostgreSQL", "SignalR", "Docker", "GitHub Actions"],
-    links: [
-      { label: "Projeto", href: "https://rpguild.pages.dev/" },
-      { label: "Repositório", href: "https://github.com/Matheus-Oli/RPGuild" },
     ],
   },
   {
