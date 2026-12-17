@@ -182,7 +182,7 @@ export function Portfolio() {
             <SectionHead
               eyebrow="Projetos"
               title="Projetos profissionais, freelance e acadêmicos"
-              lede="Uma seleção do que construí no trabalho, como freelancer, na faculdade e como voluntário."
+              lede="Uma seleção do que construí no trabalho, como freelancer, na faculdade, como voluntário e por conta própria."
             />
             <div className="cases">
               {projects.map((project) => {
